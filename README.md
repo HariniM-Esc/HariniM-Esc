@@ -4,7 +4,7 @@
 ![Status](https://img.shields.io/badge/Status-Open%20to%20Internships-brightgreen?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-> 2nd Year B.E. Computer Science & Engineering Student at Rajalakshmi Institute of Technology, Chennai.
+> 3nd Year B.E. Computer Science & Engineering Student at Rajalakshmi Institute of Technology, Chennai.
 > Passionate about turning raw data into clear, visual insights.
 
 
@@ -14,7 +14,7 @@
 
 - 🎓 **Degree** — B.E. Computer Science & Engineering (2024 – 2028)
 - 🏫 **College** — Rajalakshmi Institute of Technology, Chennai
-- 📊 **Interest** — Data Analytics, Dashboard Design, Data Visualization
+- 📊 **Interest** — Data Analytics, UI/UX developer ,Dashboard Design, Data Visualization
 - 📍 **Location** — Chennai, Tamil Nadu, India
 - 💼 **Status** — Actively looking for Internships & Entry-Level Roles
 
